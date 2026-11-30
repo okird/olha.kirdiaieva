@@ -14,11 +14,14 @@ The client came to our agency with a request to design a B2B weather monitoring 
 
 ## Process
 ### Top-down architecture approach
-The client has not agreed to user interviews, so instead I used their domain knowledge and insights from desk reseach.
+
+The client did not agree to user interviews, so I relied on their domain knowledge and desk research instead.
 
 After gathering the initial requirements, I defined the information architecture and built a user flow that helped me prioritize features and lay a foundation for the wireframes. Users can set up alerts to get notified about extreme weather at selected locations. I used a top-down approach for the alert setup, so users can create all necessary data objects during the workflow without interruptions.
 
 ![[weather-flow.png | User flow for creating a weather alert: select a location, select a weather definition, configure notifications and recipients, with branches for adding a new location, definition or contact]]
+
+The top-down approach is recommended by Nielsen Norman Group for creating complex entities. It reduces upfront planning and the context switching that happens when a related entity is missing.
 
 ## Solution
 ### Weather events at a glance
@@ -29,7 +32,10 @@ To make design decisions easy to discuss and iterate on, I created a highly deta
 ![[weather-interaction.gif | Animated prototype of the timeline view for one location, showing weather events of different severity across the day and a scrollable date bar]]
 
 ### Advanced customization
+
 The system is highly customizable and allows users to create custom weather definitions depending on their needs. They can build complex conditions to define which weather events are relevant for them.
+
+According to the client's insights, the users are advanced weather professionals who need granular control over their alerts. So instead of a simpler set of presets, I designed a full condition builder with logical operators. It allows users to focus on relevant alerts for their type of assets.
 
 ![[weather-definition.png | Form for a new weather definition with a title, severity, a readable preview of the conditions, and groups of parameters such as surface temperature and wind speed joined with logical operators]]
 

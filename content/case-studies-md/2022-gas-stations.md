@@ -9,11 +9,11 @@ testimonial_by: "Head of Product Innovation, quote from the agency review"
 ---
 
 ## Context
-### UX in the need of maintenance
+### UX in need of maintenance
 
 This project was a redesign of a 20-year-old B2B asset management system used primarily by gas stations to keep track of their equipment and perform required maintenance. My goal was to reduce complexity and support the customizable workflows of different user types across 5,000+ stations.
 
-As a UX designer at an agency, I was fully responsible for UX research, wireframing, prototyping, and communication with the client. My main deliverable was a UX prototype, the UI was redesigned in 2026 for this case study.
+As a UX designer at an agency, I was fully responsible for UX research, wireframing, prototyping, and direct communication with the client. My main deliverable was a UX prototype, the UI was redesigned in 2026 for this case study.
 
 ## Process
 ### Finding balance between consistency and change
@@ -48,12 +48,17 @@ While keeping the original layout, I introduced some UX changes to improve usabi
 - **Quick status change.** Clicking the "Status" chip opens a pop-over that allows users to update the report status without opening a separate page.
 - **Customizable filters.** At the top of the page, there is a ribbon with a set of filters. This set can be edited through the "All Filters" menu by clicking the eye icon next to a filter. Also, users can save a preset of values as a template and load them whenever needed.
 
+![[reports-table-bulk-actions.png | Reports table with six rows selected and a ribbon of batch actions: change status, change assignee, add to project, export, send as email, cancel, archive]]
+
 ### Cutting 2 steps for quick reporting
+
 The most challenging part of the system was the report creation flow. Previously, it was a long and unpredictable form where new questions appeared out of nowhere. This created high friction for users who needed to quickly create reports in order to get the equipment fixed as soon as possible.
+
+![[reports-new-ui-filled.png | First step of the new report form: report details, a file upload area, and a step-by-step selection of object, report type, equipment and fault]]
 
 After reviewing the information architecture, I was able to simplify the flow by collapsing three different steps into one and then split the form into two pages. This way, I put the required information upfront while moving the optional details to the second page.
 
-![[reports-new-ui-filled.png | First step of the new report form: report details, a file upload area, and a step-by-step selection of object, report type, equipment and fault]]
+![[reports-new-ui-step-2.png | Second step of the report form: damage claim details, additional details, and generated details with a suggested supplier and response time]]
 
 Revisiting the project in 2026, this layout could open an opportunity to pre-fill the report with AI using data from the uploaded documents. This wasn't feasible when the project was first designed, but could save even more time for the users when creating reports.
 
